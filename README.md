@@ -8,6 +8,8 @@ Built on a synthetic portfolio of **5,000 customers and 42,000 transactions**, g
 
 **Timeline:** first version built Jul–Aug 2026; audited and rebuilt as v2 in Sep 2026 (see [roadmap](docs/roadmap.md)).
 
+**Live demo:** [frontend-orcin-ten-74.vercel.app](https://frontend-orcin-ten-74.vercel.app/) (the backend runs on a free server, so the first load can take up to a minute).
+
 ![Executive summary](docs/screenshots/01-executive.png)
 
 ---
