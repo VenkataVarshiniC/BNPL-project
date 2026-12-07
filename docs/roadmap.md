@@ -4,7 +4,7 @@
 >
 > This document contains **two different things**, and conflating them would misrepresent the project.
 >
-> **Actual development timeline: three days**, 10–12 September 2026, one contributor. That is the whole of it.
+> **Actual development timeline:** a first version was built July–August 2026 (frontend completed 14 July, README 6 August; that version's repository history was not retained). The **v2 audit and rebuild took three days**, 10–12 September 2026, one contributor.
 >
 > **The eight-week roadmap below is a proposed product delivery structure** — how this product would be sequenced by a team building it properly, with discovery, validation and a real UAT cycle. **No part of it describes work that was performed over eight weeks.** It is included because sequencing a product is a project-management competency worth demonstrating, and it is labelled so it cannot be mistaken for history.
 
@@ -18,7 +18,7 @@
 | 2 | 11 Sep 2026 | Product build | Executive dashboard, risk analysis, strategy simulator, scenario comparison, decision summary |
 | 3 | 12 Sep 2026 | Governance · validation · narrative | Risk register, RAID, decision log, UAT execution, retrospective, architecture, README, case study |
 
-**Prior to this:** an initial version of the backend, model and dashboard existed (2 commits). The three days transformed it from an analysis with a UI into a decision-support product with a defensible recommendation. What changed and why is in the [decision log](decision-log.md) and [retrospective](retrospective.md).
+**Prior to this:** a first version of the backend, model and dashboard (built July–August 2026) existed. The three days transformed it from an analysis with a UI into a decision-support product with a defensible recommendation. What changed and why is in the [decision log](decision-log.md) and [retrospective](retrospective.md).
 
 ---
 
