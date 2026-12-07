@@ -100,4 +100,4 @@ In priority order, with the reasoning in the [backlog](product-backlog.md#forwar
 
 This project demonstrates a method, not a finding about BNPL lending. The data is synthetic, the central assumption is unmeasured, and nothing was validated by anyone other than its author.
 
-What it does show is a specific discipline: auditing an inherited analysis, finding the ways it flattered itself, correcting them at the cost of the headline figure, and reporting the trade-off rather than the optimum. The most defensible thing in it is that the number got smaller.
+What it does show is a specific discipline: auditing my own first-version analysis, finding the ways it flattered itself, correcting them at the cost of the headline figure, and reporting the trade-off rather than the optimum. The most defensible thing in it is that the number got smaller.

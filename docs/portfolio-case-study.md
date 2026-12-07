@@ -210,7 +210,7 @@ Which points directly at the lever I couldn't test: **risk-based pricing**. It's
 
 ## 13 · What I'd do differently
 
-- **Run the inherited code before reading it.** Three of four defects surfaced from running it.
+- **Run the earlier version before rereading it.** Three of four defects surfaced from running it.
 - **Derive UAT expectations from the requirement, not the implementation.** UAT-03 failed because it was written while looking at `config.py` instead of FR-06.
 - **Set the volume floor from the analysis, not by assumption.** 75% was chosen before I knew the book can't break even above ~68% approval.
 
